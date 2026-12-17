@@ -26,7 +26,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
 ![Overall churn percentage](churn-percentage.png)
 
-![Churn by senior citizen](churn-by-senior-citizen.png)
+![Churn by senior citizen](churn-by-senior-citizen(2).png)
 
 ## Key findings
 - **Overall churn:** 1,869 of 7,043 customers (26.54%) churned
