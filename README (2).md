@@ -24,15 +24,18 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 
 **Customers by contract**
 
-![Customers by contract](contract.png)
+<img width="292" height="293" alt="contract" src="https://github.com/user-attachments/assets/5b3cafa0-ea6b-43d3-aaea-9a6f81bbb5cd" />
+
 
 **Overall churn percentage**
 
-![Overall churn percentage](churn.png)
+<img width="221" height="202" alt="churn" src="https://github.com/user-attachments/assets/955134ad-3da6-4217-a3b0-e4bd8e5f8bc9" />
+
 
 **Churn by senior citizen**
 
-![Churn by senior citizen](senior.png)
+<img width="338" height="289" alt="senior" src="https://github.com/user-attachments/assets/4df45567-796f-4a8d-acca-1bbe20ac3f70" />
+
 
 ## Key findings
 - **Overall churn:** 1,869 of 7,043 customers (26.54%) churned
